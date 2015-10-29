@@ -106,3 +106,27 @@ public class Janela3 extends JFrame{
 
 }
 
+Na pasta do projeto, colar a figura que usará na aplicação.
+package Janela;
+
+import javax.swing.*;
+import java.awt.*;
+
+public class Janela extends JFrame{
+
+	JLabel imagem;
+	public Janela(){
+		super("Uso da classe JLabel do Swing com Imagem");
+		Container tela = getContentPane();
+		ImageIcon icone = new ImageIcon("Duke.jpg");
+		imagem = new JLabel(icone);
+		tela.add(imagem);
+		setSize(500, 460);
+		setVisible(true);
+	}
+
+	public static void main(String args[]){
+		Janela app = new Janela();
+		app.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+	}
+}
