@@ -1,7 +1,8 @@
-Welcome to the POO wiki!
+# Welcome to the POO wiki!
 
-Janela 1
+## Janela 1
 
+```java
 package Janelas;
 
 import java.awt.Color;
@@ -30,9 +31,10 @@ public class Janela1 extends JFrame{
 	
 	
 }
+```
+## Janela 2
 
-Janela 2
-
+```java
 package Janelas;
 
 import javax.swing.BorderFactory;
@@ -60,9 +62,10 @@ public class Janela2 extends JFrame{
 	}
 
 }
-
-Janela 3
-
+```
+## Janela 3
+ 
+```java
 package Janelas;
 
 import java.awt.Color;
@@ -105,8 +108,11 @@ public class Janela3 extends JFrame{
 	}
 
 }
+```
 
 Na pasta do projeto, colar a figura que usará na aplicação.
+
+```java
 package Janela;
 
 import javax.swing.*;
@@ -130,9 +136,9 @@ public class Janela extends JFrame{
 		app.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 	}
 }
-
-Janela com botões
-
+```
+## Janela com botões
+```java
 package Janelas;
 
 import java.awt.event.ActionEvent;
@@ -178,3 +184,4 @@ public class Janela4 extends JFrame implements ActionListener{
 	}
 			
 	}
+```
