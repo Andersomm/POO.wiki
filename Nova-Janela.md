@@ -1,4 +1,6 @@
-Classe 1 - Janela8
+Classe 1 - Janela8 Modelo com duas Classes
+
+```java
 package Janela;
 
 import java.awt.FlowLayout;
@@ -40,9 +42,9 @@ public class Janela8 extends JFrame{
         add(jpnBotoes);
     }
 }
-
+```
 Classe 2 - Janela8Action
-
+```java
 package Janela;
 
 	import static javax.swing.JOptionPane.showMessageDialog;
@@ -79,3 +81,4 @@ package Janela;
 	        
 	    }
 	}
+```
