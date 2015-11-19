@@ -1,4 +1,6 @@
+Janela 5 - ActionListener
 
+```java
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 
@@ -50,8 +52,7 @@ public class Janela5 extends JFrame implements ActionListener{
 		painel.add(btnImagem);
 		add(painel);
 		setVisible(true);
-		
-		
+			
 	}
 
 	@Override
@@ -60,5 +61,5 @@ public class Janela5 extends JFrame implements ActionListener{
 		JOptionPane.showMessageDialog(null, "Você clicou no botão Sair.");
 		System.exit(0);
 	}
-
 }
+```
