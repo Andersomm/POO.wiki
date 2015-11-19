@@ -1,4 +1,4 @@
-Janela 5 - ActionListener
+Janela 5 - Imagem em Botão
 
 ```java
 import java.awt.event.ActionEvent;
@@ -23,7 +23,6 @@ public class Janela5 extends JFrame implements ActionListener{
 		
 		btnOk.setToolTipText("OK");
 		btnSair.setToolTipText("Sair");
-		
 		
 		btnSair.addActionListener(new ActionListener(){
 			public void actionPerformed(ActionEvent arg0) {
