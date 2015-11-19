@@ -4,9 +4,9 @@
 **- Passo 1:**
 Vocês receberam uma aplicação agenda em modelo estruturado.
 A partir desta aplicação, vocês devem utilizar os conceitos de OO para:
-**1.1 -** Criar uma classe conexão
-**1.2 -** Criar uma classe de criação da Frame
-**1.3 -** Criar uma classe para a manipulação dos Dados no BD(MySQL).
+**1.1** Criar uma classe conexão
+**1.2** Criar uma classe de criação da Frame
+**1.3** Criar uma classe para a manipulação dos Dados no BD(MySQL).
 
 **Obs:** Fica livre para criar mais classes caso ache necessário.
 
